@@ -32,7 +32,7 @@ I decided to challenge the assumption about working based on dependencies.  I sp
 * retiring disk space / hardware,
 * and saving CPU time with new hardware
 
-Mishkin asked the teams to treat the data warehouse tables as the PBIs and have both Oracle and [Teradata](http://tekslate.com/) running simultaneously (in production) with updates every Sprint for migrating data between the two platforms. The project got significant benefits of this technique.
+Mishkin asked the teams to treat the data warehouse tables as the PBIs and have both Oracle and [Teradata](http://tekslate.com/teradata-training/) running simultaneously (in production) with updates every Sprint for migrating data between the two platforms. The project got significant benefits of this technique.
 
 
 
